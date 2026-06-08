@@ -1,0 +1,13 @@
+{
+    "IsEncrypted": false,
+    "Values": {
+        "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+        "FUNCTIONS_WORKER_RUNTIME": "node",
+
+        "// CosmosDBMongoConnection": "Connection string for the Cosmos DB for MongoDB vCore cluster the bindings target. Format: mongodb+srv://<user>:<password>@<cluster>.mongocluster.cosmos.azure.com/?... (URL-encode the password). The Bicep + azd postprovision hook will populate this for you; set it manually here if you bring your own cluster.",
+        "CosmosDBMongoConnection": "mongodb+srv://mongoadmin:<URL_ENCODED_PASSWORD>@<your-cluster>.mongocluster.cosmos.azure.com/?tls=true&authMechanism=SCRAM-SHA-256&retrywrites=false&maxIdleTimeMS=120000",
+
+        "COSMOS_DATABASE_NAME": "productsdb",
+        "COSMOS_COLLECTION_NAME": "products"
+    }
+}
